@@ -7,52 +7,35 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <div class="nav-container">
-            <a href="#" class="logo">VELORA</a>
-
-            <div class="search-bar">
-                <input type="text" id="searchInput" placeholder="Search products..">
-                <button>Search</button>
-            </div>
-
-            <div class="nav-actions">
-                <a href="#" class="nav-btn">👤 Account</a>
-                <a href="#" class="nav-btn">🛒 Cart  <span id="cartCount"></span></a>
-                <a href="#" class="nav-btn">📦 Orders</a>
-            </div>
-        </div>
-    </header>
-
-    <main class="main-content">
-        <div id="homePage" class="page">
-            <section class="hero">
-                <div class="hero-content">
-                    <h1>
-                        Welcome to VELORA
-                    </h1>
-                    <p>
-                        Discover amazing products at unbeatable prices
-                    </p>
-
-                    <a href="#categories" class="hero-btn">Shop Now</a>
-                </div> 
-            </section>
-
-            <section class="categories" id="categories">
-                <div class="container">
-                    <h2>
-                        Shop by Category
-                    </h2>
-                    <div class="category-grid" id="categoryGrid">
-                        <!-- CAtegories will be populated here  -->
-                    </div>
-                </div>
-            </section>
-        </div>
-    </main>
     
+    <section id="header">
+        <a href=""><img src="img/Velora_log-removebg-preview.png" class="logo" alt="image"></a>
 
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="cart.html"><img src="img/stored.png" alt="image"></a></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="hero">
+        <h4>Trade-in-offer</h4>
+        <h2>Super value deals</h2>
+        <h1>On all products</h1>
+        <p>Save more with coupons & up to 70% off!</p>
+        <button>Shop Now</button>
+    </section>
+
+    <section id="feature">
+        <div class="fe-box">
+            <img src="img/features/f1.png" alt="">
+            <h6>Free Shipping</h6>
+        </div>
+    </section>
 
     <script src="script.js"></script>
 </body>
