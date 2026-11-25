@@ -43,6 +43,10 @@ p {
     margin: 40px 0;
 }
 
+#navbar li a.active {
+  color: #088178;
+}
+
 button.normal {
     font-size: 14px;
     font-weight: 600;
@@ -937,4 +941,13 @@ footer .copyright {
         justify-content: center;
         gap: 0px;
     }
+}
+
+/* ------------------------------------------------------------------------------------------------- */
+
+
+/* Shop Pagw  */
+
+#page-header{
+    background-color: url("");
 }
