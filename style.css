@@ -131,14 +131,14 @@ body {
     left: 20px;
 }
 
-#navbar #storeImage  {
+#navbar #storeImage {
     width: 28px;
     height: 28px;
     object-fit: contain;
     display: block;
 }
 
-#navbar #close img{
+#navbar #close img {
     width: 28px;
     height: 28px;
     object-fit: contain;
@@ -890,7 +890,6 @@ footer .copyright {
         top: 0;
         right: -500px;
         height: 100vh;
-        width: 300px;
         background-color: #E3E6F3;
         box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
         padding: 80px 0 0 10px;
@@ -898,13 +897,13 @@ footer .copyright {
         transition: 0.3s;
     }
 
-    #navbar #close img{
-    margin-bottom: 20px;
-    display: block;
-    align-items: center;
-}
+    #navbar #close img {
+        margin-bottom: 20px;
+        display: block;
+        align-items: center;
+    }
 
-    #navbar.active{
+    #navbar.active {
         right: 0px;
     }
 
@@ -914,5 +913,28 @@ footer .copyright {
 
     #mobile #hamburger img {
         display: flex;
+    }
+}
+
+@media (max-width: 477px) {
+    #feature .fe-box {
+        width: 150px;
+        margin: 0 0 15px 0;
+    }
+
+    #product1 h2 {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    #product1 p {
+        font-size: 12px;
+        color: #465b52;
+        margin: 8px 0 12px 0;
+    }
+
+    #product1 .pro-container {
+        justify-content: center;
+        gap: 0px;
     }
 }
