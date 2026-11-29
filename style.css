@@ -1204,3 +1204,83 @@ footer .copyright {
         width: 100%;
     }
 }
+/* --------------------------------------------------------------------------------------*/
+
+
+/* about section */
+
+#page-header.about-header{
+    background-image: url("img/about/banner.png");
+}
+
+#about-head {
+  display: flex;
+  align-items: center;
+}
+
+#about-head img {
+  width: 50%;
+  height: auto;
+}
+
+#about-head div {
+  padding-left: 40px;
+}
+
+#about-head h2 {
+  font-size: 46px;
+  line-height: 54px;
+  color: #222;
+  margin-bottom: 15px;
+}
+
+#about-head p {
+  font-size: 16px;
+  color: #465b52;
+  line-height: 1.6;
+  margin: 15px 0 20px 0;
+}
+
+#about-head abbr {
+  font-size: 16px;
+  color: #465b52;
+  line-height: 1.5;
+  text-decoration: underline dotted;
+}
+
+#about-head marquee {
+  margin-top: 10px;
+  padding: 4px 0;
+  font-size: 15px;
+  color: #222;
+}
+
+@media (max-width: 799px) {
+  .section-p1 {
+    padding: 40px 40px;
+  }
+}
+
+@media (max-width: 477px) {
+  .section-p1 {
+    padding: 20px;
+  }
+
+  #about-head {
+    flex-direction: column;
+  }
+
+  #about-head img {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  #about-head div {
+    padding-left: 0px;
+  }
+
+  #about-head h2 {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
